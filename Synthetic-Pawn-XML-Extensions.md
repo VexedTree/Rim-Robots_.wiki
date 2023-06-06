@@ -1,5 +1,4 @@
 ### `canFallIll` 
-
 Toggles if pawns with the given extension can be chosen for disease incidents. Currently a flat toggle, eventually there will be a disease whitelist.
 
 ### `incapableOfLove` - Toggles multiple things. Namely, if pawns with the given extension can attempt a romance, accept romancing by another, be targeted by the psychic love psycast, or bond with animals.
