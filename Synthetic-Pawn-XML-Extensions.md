@@ -3,6 +3,8 @@ Pawns with the `VexedThings.HumanlikeMechanoidsExtension` will not be able to: b
 
 
 
+***
+
 ### `canFallIll` 
 Toggles if pawns with the given extension can be chosen for disease incidents. Currently a flat toggle, eventually there will be a disease whitelist.
 
