@@ -1,3 +1,8 @@
+## `Inherited patchwork`
+Pawns with the `VexedThings.HumanlikeMechanoidsExtension` will not be able to: be targeted for xenogerm implantation, be victim to sanguophage abilities/bites, or enter growth pods, gene rippers/extractors, biosculpting pods, or subcore rippers/scanners.
+
+
+
 ### `canFallIll` 
 Toggles if pawns with the given extension can be chosen for disease incidents. Currently a flat toggle, eventually there will be a disease whitelist.
 
