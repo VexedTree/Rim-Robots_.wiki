@@ -5,7 +5,9 @@ If the line is not defined by the modder it defaults to `true`.
 
 There is no Automatonophile trait; instead, Body Modder acts as such with a simple social boost towards robot pawns.
 
-The following describes all the interactions:
+**The following describes all the interactions**:
+
+--------------------------------->
 
 **Anthropophobia**: Hatred / "love" of all biological humanlike pawns. Any pawn with this trait will have a -25 social malice against pawns that are defined as `isFlesh = true`. 
 
