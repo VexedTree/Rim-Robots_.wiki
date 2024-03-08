@@ -35,7 +35,7 @@ Toggles multiple things. Namely, if pawns with the given extension can attempt a
 ### `pawnCannotPerceiveBeauty`
 Toggles if pawns with the given extension will change opinion depending on the beauty/disfigurement of a pawn.
 
-***Misc***
+***
 ### `willSpawnWithTraits`
 Allows/disallows traits on the pawn at generation. Excluding those forced by trait chances from HAR, or backstoryDefs.
 
