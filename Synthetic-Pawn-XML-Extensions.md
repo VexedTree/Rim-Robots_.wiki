@@ -2,6 +2,14 @@
 Pawns with the `VexedThings.HumanlikeMechanoidsExtension` will not be able to: be targeted for xenogerm implantation, be victim to sanguophage abilities/bites, or enter growth pods, gene rippers/extractors, biosculpting pods, or subcore rippers/scanners.
 
 
+Blacklists
+***
+
+### `blackListedJobs`
+Takes the `jobDefs` defined in the `li` and stops that pawn from performing them.
+
+### `blackListedHediffs`
+Takes the `hediffDefs` defined in the `li` and stops them from being applied to the pawn.
 
 ***
 
