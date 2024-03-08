@@ -34,9 +34,9 @@ Toggles if pawns with the given extension will change opinion depending on the b
 
 
 
-### `disabledJobs`
+### `blackListedJobs`
 Takes the `jobDefs` defined in the `li` and stops that pawn from performing them.
 
-### `disabledHediffs`
+### `blackListedHediffs`
 Takes the `hediffDefs` defined in the `li` and stops them from being applied to the pawn.
 
